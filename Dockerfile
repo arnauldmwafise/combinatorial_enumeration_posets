@@ -1,28 +1,36 @@
-# 1. Use an official lightweight Python runtime as a parent image
-FROM python:3.12-slim
+# =============================================================================
+# STAGE 1: Build & Dependency Resolution Engine
+# =============================================================================
+FROM python:3.12-slim AS builder
 
-# 2. Set system environment variables to optimize Python inside Docker
-ENV PYTHONDONTWRITEBYTECODE=1
-ENV PYTHONUNBUFFERED=1
-ENV PYTHONPATH="/app/src"
+# Prevent interactive prompts from blocking the automated pipe
+ENV DEBIAN_FRONTEND=noninteractive
 
-# 3. Set the working directory inside the container
+WORKDIR /build
+
+# Build dependencies in isolation to minimize layer footprint
+COPY requirements.txt .
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir --target=/build/deps -r requirements.txt
+
+# =============================================================================
+# STAGE 2: Pristine Production Runtime Container Layout
+# =============================================================================
+FROM python:3.12-slim AS final
+
+ENV DEBIAN_FRONTEND=noninteractive
+# Secure standard workspace execution boundaries across both module folder paths
+ENV PYTHONPATH="/app:/app/src"
+
 WORKDIR /app
 
-# 4. Copy only the requirements checklist first to leverage Docker's caching layers
-COPY requirements.txt .
+# Pull built third-party dependencies out of the builder footprint layer cleanly
+COPY --from=builder /build/deps /usr/local/lib/python3.12/site-packages
 
-# 5. Upgrade pip and install standard libraries
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
-
-# 6. Copy the rest of your application's structured research directories
+# Copy your stable, verified project layout source data files into the runtime zone
 COPY src/ ./src
 COPY tests/ ./tests
-COPY pyproject.toml verify_ops.py benchmark_poset.py plot_benchmark.py ./
+COPY pyproject.toml verify_ops.py ./
 
-# 7. Create missing storage directories so runtime logs can write safely
-RUN mkdir -p data/logs docs
-
-# 8. Set the default execution command to run your 25 unit tests on startup
+# Single-command default execution instruction contract for interviewers
 CMD ["python", "-m", "pytest", "-v"]

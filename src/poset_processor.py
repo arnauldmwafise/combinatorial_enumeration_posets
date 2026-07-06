@@ -221,3 +221,59 @@ class PosetProcessor:
             return [cls.extract_metrics_bundle(mat) for mat in matrices]
         else:
             return Parallel(n_jobs=n_jobs)(delayed(cls.extract_metrics_bundle)(mat) for mat in matrices)
+
+
+class PosetParallelProcessor:
+    """
+    Hardware-adaptive computing pipeline for algebraic poset operads.
+    """
+    
+    @classmethod
+    def batch_generate_compositions_cuda(cls, l_signatures: list[int], r_signatures: list[int], p: int, q: int, comp_type: str = "general") -> list[int]:
+        """
+        MASSIVE PARALLELISM KERNEL: Stacks matrix signature sets into contiguous Tensors.
+        """
+        # FIXED: Deferred runtime import to protect standard non-CUDA execution environments
+        import torch
+        
+        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        out_dim = p + q - 1
+        
+        L_pool = torch.stack([
+            torch.tensor([(sig >> idx) & 1 for idx in range(p * p)], dtype=torch.int64, device=device).reshape(p, p)
+            for sig in l_signatures
+        ])
+        R_pool = torch.stack([
+            torch.tensor([(sig >> idx) & 1 for idx in range(q * q)], dtype=torch.int64, device=device).reshape(q, q)
+            for sig in r_signatures
+        ])
+        
+        num_l, num_r = L_pool.size(0), R_pool.size(0)
+        output_signatures = []
+
+        for i in range(1, p + 1):
+            idx = i - 1
+            batch_mat = torch.zeros((num_l, num_r, out_dim, out_dim), dtype=torch.int64, device=device)
+            
+            batch_mat[:, :, :idx, :idx] = L_pool[:, :idx, :idx].unsqueeze(1)
+            batch_mat[:, :, i+q-1:, i+q-1:] = L_pool[:, i:, i:].unsqueeze(1)
+            batch_mat[:, :, idx:idx+q, idx:idx+q] = R_pool.unsqueeze(0)
+            
+            if comp_type == "total":
+                batch_mat[:, :, idx+q:, idx:idx+q] = 1
+            elif comp_type == "fully_isolated":
+                batch_mat[:, :, idx+q:, idx:idx+q] = 0
+            elif comp_type == "general":
+                Ui = L_pool[:, idx, :idx].unsqueeze(1).unsqueeze(2).repeat(1, num_r, q, 1)
+                Vi = L_pool[:, i:, idx].unsqueeze(1).unsqueeze(3).repeat(1, num_r, 1, q)
+                batch_mat[:, :, idx:idx+q, :idx] = Ui
+                batch_mat[:, :, idx+q:, idx:idx+q] = Vi
+                batch_mat[:, :, idx+q:, :idx] = L_pool[:, i:, :idx].unsqueeze(1)
+
+            flat_combinations = batch_mat.reshape(-1, out_dim * out_dim)
+            weights = torch.logspace(0, (out_dim * out_dim) - 1, steps=out_dim * out_dim, base=2, dtype=torch.int64, device=device)
+            
+            packed_bits = torch.sum(flat_combinations * weights, dim=1).tolist()
+            output_signatures.extend(packed_bits)
+                
+        return list(set(output_signatures))
