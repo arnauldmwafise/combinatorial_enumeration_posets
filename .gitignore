@@ -9,3 +9,4 @@ paper/*.out
 paper/*.toc
 # manuscript sources are kept private until publication
 paper/
+.vscode/
