@@ -1,0 +1,13 @@
+n=2 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=2 time=0.0s
+n=3 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=4 time=0.0s
+n=4 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=9 time=0.0s
+n=5 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=21 time=0.0s
+n=6 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=54 time=0.0s
+n=7 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=148 time=0.0s
+n=8 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=434 time=0.0s
+n=9 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=1352 time=0.1s
+n=10 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=4421 time=0.3s
+n=11 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=15073 time=1.8s
+n=12 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=53118 time=11.2s
+n=13 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=192470 time=63.5s
+n=14 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=713152 time=390.3s

@@ -1,0 +1,12 @@
+n=2 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=2 time=0.0s
+n=3 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=5 time=0.0s
+n=4 SL_lab=2 SL_any=1 SL_all=1 SR_lab=2 SR_any=1 SR_all=1 DD_lab=0 DD_any=0 DD_all=0 SE_lab=4 SE_any=2 SE_all=2 SL_iso=0 SR_iso=0 DD_iso=0 classes=15 time=0.0s
+n=5 SL_lab=10 SL_any=5 SL_all=4 SR_lab=10 SR_any=5 SR_all=4 DD_lab=2 DD_any=1 DD_all=1 SE_lab=22 SE_any=11 SE_all=9 SL_iso=2 SR_iso=2 DD_iso=0 classes=48 time=0.0s
+n=6 SL_lab=52 SL_any=22 SL_all=19 SR_lab=52 SR_any=22 SR_all=19 DD_lab=8 DD_any=4 DD_all=3 SE_lab=112 SE_any=48 SE_all=41 SL_iso=12 SR_iso=12 DD_iso=2 classes=167 time=0.0s
+n=7 SL_lab=238 SL_any=82 SL_all=74 SR_lab=238 SR_any=82 SR_all=74 DD_lab=42 DD_any=17 DD_all=15 SE_lab=518 SE_any=181 SE_all=163 SL_iso=58 SR_iso=58 DD_iso=10 classes=602 time=0.0s
+n=8 SL_lab=1130 SL_any=308 SL_all=292 SR_lab=1130 SR_any=308 SR_all=292 DD_lab=186 DD_any=60 DD_all=55 SE_lab=2446 SE_any=676 SE_all=639 SL_iso=248 SR_iso=248 DD_iso=46 classes=2256 time=0.0s
+n=9 SL_lab=5364 SL_any=1157 SL_all=1117 SR_lab=5364 SR_any=1157 SR_all=1117 DD_lab=892 DD_any=226 DD_all=218 SE_lab=11620 SE_any=2540 SE_all=2452 SL_iso=1020 SR_iso=1020 DD_iso=190 classes=8660 time=0.2s
+n=10 SL_lab=26112 SL_any=4435 SL_all=4366 SR_lab=26112 SR_any=4435 SR_all=4366 DD_lab=4234 DD_any=849 DD_all=825 SE_lab=56458 SE_any=9719 SE_all=9557 SL_iso=4120 SR_iso=4120 DD_iso=772 classes=33958 time=1.5s
+n=11 SL_lab=128964 SL_any=17308 SL_all=17143 SR_lab=128964 SR_any=17308 SR_all=17143 DD_lab=20748 DD_any=3278 DD_all=3249 SE_lab=278676 SE_any=37894 SE_all=37535 SL_iso=16592 SR_iso=16592 DD_iso=3100 classes=135292 time=6.3s
+n=12 SL_lab=647626 SL_any=68649 SL_all=68377 SR_lab=647626 SR_any=68649 SR_all=68377 DD_lab=102852 DD_any=12873 DD_all=12777 SE_lab=1398104 SE_any=150171 SE_all=149531 SL_iso=67032 SR_iso=67032 DD_iso=12472 classes=546422 time=38.5s
+n=13 SL_lab=3293446 SL_any=276165 SL_all=275524 SR_lab=3293446 SR_any=276165 SR_all=275524 DD_lab=518662 DD_any=51341 DD_all=51234 SE_lab=7105554 SE_any=603671 SE_all=602282 SL_iso=272492 SR_iso=272492 DD_iso=50440 classes=2231462 time=210.7s

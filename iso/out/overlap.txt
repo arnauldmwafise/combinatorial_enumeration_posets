@@ -1,0 +1,7 @@
+n=3: |gen|=5 |min|=5 |max|=5 |gen&min|=5 |gen&max|=5 |min&max|=5 |all3|=5
+n=4: |gen|=15 |min|=15 |max|=15 |gen&min|=14 |gen&max|=14 |min&max|=14 |all3|=13
+n=5: |gen|=48 |min|=48 |max|=48 |gen&min|=39 |gen&max|=39 |min&max|=36 |all3|=31
+n=6: |gen|=167 |min|=167 |max|=167 |gen&min|=115 |gen&max|=115 |min&max|=93 |all3|=76
+n=7: |gen|=602 |min|=602 |max|=602 |gen&min|=340 |gen&max|=340 |min&max|=228 |all3|=178
+n=8: |gen|=2256 |min|=2256 |max|=2256 |gen&min|=1034 |gen&max|=1034 |min&max|=562 |all3|=423
+n=9: |gen|=8660 |min|=8660 |max|=8660 |gen&min|=3178 |gen&max|=3178 |min&max|=1360 |all3|=988

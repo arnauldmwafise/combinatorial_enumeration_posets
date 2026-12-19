@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and the software as below."
+title: "combinatorial_enumeration_posets: enumeration of operadically generated poset matrices"
+version: 2.0.0
+date-released: 2026-11-08
+license: MIT
+repository-code: "https://github.com/arnauldmwafise/combinatorial_enumeration_posets"
+authors:
+  - family-names: Mwafise
+    given-names: Arnauld Mesinga
+    email: arnauldmesinga@gmail.com
+    affiliation: "South East Technological University, Waterford, Ireland"
+keywords: [poset matrices, operads, Schroeder numbers, exhaustive enumeration, reverse search]
+preferred-citation:
+  type: article
+  title: "Computational and combinatorial enumeration of poset matrices"
+  authors:
+    - family-names: Mwafise
+      given-names: Arnauld Mesinga
+  year: 2026
+  notes: "Preprint https://osf.io/preprints/osf/vg7pr_v1"
+references:
+  - type: article
+    title: "Operads of poset matrices"
+    authors:
+      - family-names: Cheon
+        given-names: Gi-Sang
+      - family-names: Choi
+        given-names: Hong Joon
+      - family-names: Giraudo
+        given-names: Samuele
+      - family-names: Mwafise
+        given-names: Arnauld Mesinga
+    journal: "Electronic Journal of Combinatorics"
+    volume: 33
+    issue: 2
+    year: 2026
+    doi: 10.37236/14396

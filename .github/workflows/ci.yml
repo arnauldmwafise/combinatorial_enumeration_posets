@@ -1,49 +1,28 @@
-name: Poset Research Pipeline CI
+name: CI
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
 
 jobs:
-  build-and-test:
-    runs-on: windows-latest
-
-    # FIXED: Globally exposes environment paths so cloud runners can resolve  src/ folder modules
-    env:
-      PYTHONPATH: "src;."
-
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.9", "3.12"]
+    runs-on: ${{ matrix.os }}
     steps:
-    - name: Checkout Code Repository
-      uses: actions/checkout@v4
-
-    - name: Set Up Python 3.12 Environment
-      uses: actions/setup-python@v5
-      with:
-        python-version: '3.12'
-        cache: 'pip'
-
-    # FIXED: Merged step to install torch alongside the ecosystem to validate  parallel tensor engine
-    - name: Install Combinatorial Dependencies
-      run: |
-        python -m pip install --upgrade pip
-        python -m pip install numpy networkx joblib matplotlib pytest torch
-
-    - name: Execute Complete Test Engine Suite
-      run: |
-        python -m pytest -v --cache-clear
-
-    # FIXED: Added step to execute and log massive block-tensor parallelization results automatically
-    - name: Run PyTorch High-Dimensional Tensor Engine Check
-      run: |
-        python test_torch_kernel.py
-
-    - name: Run Global Theorem Enumerate Logger Check
-      run: |
-        python verify_ops.py
-
-    # NOTE: Left as-is; ensures it runs smoothly if benchmark_poset.py exists in workspace folder
-    - name: Run Latency Scaling Benchmark Check
-      run: |
-        python benchmark_poset.py --error-action SilentlyContinue
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip numpy pytest sympy
+      - name: Build C tools
+        run: make all
+      - name: Unit tests (structure theorems, Python vs C, formulas)
+        run: PYTHONPATH=src python -m pytest -q
+      - name: Formula verification against logged enumerations
+        run: python scripts/check_formulas.py data/counts

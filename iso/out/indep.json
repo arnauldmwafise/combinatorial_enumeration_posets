@@ -1,0 +1,618 @@
+{
+ "general": [
+  {
+   "n": 3,
+   "labelled": 6,
+   "classes_nauty": 5,
+   "classes_brute": 5,
+   "classes_conn": 3,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 22,
+   "classes_nauty": 15,
+   "classes_brute": 15,
+   "classes_conn": 9,
+   "classes_selfdual": 7
+  },
+  {
+   "n": 5,
+   "labelled": 90,
+   "classes_nauty": 48,
+   "classes_brute": 48,
+   "classes_conn": 30,
+   "classes_selfdual": 12
+  },
+  {
+   "n": 6,
+   "labelled": 394,
+   "classes_nauty": 167,
+   "classes_brute": 167,
+   "classes_conn": 103,
+   "classes_selfdual": 29
+  },
+  {
+   "n": 7,
+   "labelled": 1806,
+   "classes_nauty": 602,
+   "classes_brute": 602,
+   "classes_conn": 375,
+   "classes_selfdual": 54
+  },
+  {
+   "n": 8,
+   "labelled": 8558,
+   "classes_nauty": 2256,
+   "classes_conn": 1400,
+   "classes_selfdual": 130
+  },
+  {
+   "n": 9,
+   "labelled": 41586,
+   "classes_nauty": 8660,
+   "classes_conn": 5380,
+   "classes_selfdual": 258
+  }
+ ],
+ "minimal": [
+  {
+   "n": 3,
+   "labelled": 6,
+   "classes_nauty": 5,
+   "classes_brute": 5,
+   "classes_conn": 3,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 22,
+   "classes_nauty": 15,
+   "classes_brute": 15,
+   "classes_conn": 9,
+   "classes_selfdual": 8
+  },
+  {
+   "n": 5,
+   "labelled": 90,
+   "classes_nauty": 48,
+   "classes_brute": 48,
+   "classes_conn": 30,
+   "classes_selfdual": 12
+  },
+  {
+   "n": 6,
+   "labelled": 394,
+   "classes_nauty": 167,
+   "classes_brute": 167,
+   "classes_conn": 103,
+   "classes_selfdual": 29
+  },
+  {
+   "n": 7,
+   "labelled": 1806,
+   "classes_nauty": 602,
+   "classes_brute": 602,
+   "classes_conn": 375,
+   "classes_selfdual": 44
+  },
+  {
+   "n": 8,
+   "labelled": 8558,
+   "classes_nauty": 2256,
+   "classes_conn": 1400,
+   "classes_selfdual": 98
+  },
+  {
+   "n": 9,
+   "labelled": 41586,
+   "classes_nauty": 8660,
+   "classes_conn": 5380,
+   "classes_selfdual": 152
+  }
+ ],
+ "maximal": [
+  {
+   "n": 3,
+   "labelled": 6,
+   "classes_nauty": 5,
+   "classes_brute": 5,
+   "classes_conn": 3,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 22,
+   "classes_nauty": 15,
+   "classes_brute": 15,
+   "classes_conn": 9,
+   "classes_selfdual": 8
+  },
+  {
+   "n": 5,
+   "labelled": 90,
+   "classes_nauty": 48,
+   "classes_brute": 48,
+   "classes_conn": 30,
+   "classes_selfdual": 12
+  },
+  {
+   "n": 6,
+   "labelled": 394,
+   "classes_nauty": 167,
+   "classes_brute": 167,
+   "classes_conn": 103,
+   "classes_selfdual": 29
+  },
+  {
+   "n": 7,
+   "labelled": 1806,
+   "classes_nauty": 602,
+   "classes_brute": 602,
+   "classes_conn": 375,
+   "classes_selfdual": 44
+  },
+  {
+   "n": 8,
+   "labelled": 8558,
+   "classes_nauty": 2256,
+   "classes_conn": 1400,
+   "classes_selfdual": 98
+  },
+  {
+   "n": 9,
+   "labelled": 41586,
+   "classes_nauty": 8660,
+   "classes_conn": 5380,
+   "classes_selfdual": 152
+  }
+ ],
+ "boundary": [
+  {
+   "n": 3,
+   "labelled": 5,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 2,
+   "classes_selfdual": 2
+  },
+  {
+   "n": 4,
+   "labelled": 15,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 4,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 5,
+   "labelled": 52,
+   "classes_nauty": 21,
+   "classes_brute": 21,
+   "classes_conn": 10,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 6,
+   "labelled": 201,
+   "classes_nauty": 54,
+   "classes_brute": 54,
+   "classes_conn": 25,
+   "classes_selfdual": 14
+  },
+  {
+   "n": 7,
+   "labelled": 841,
+   "classes_nauty": 148,
+   "classes_brute": 148,
+   "classes_conn": 74,
+   "classes_selfdual": 14
+  },
+  {
+   "n": 8,
+   "labelled": 3726,
+   "classes_nauty": 434,
+   "classes_conn": 223,
+   "classes_selfdual": 42
+  },
+  {
+   "n": 9,
+   "labelled": 17213,
+   "classes_nauty": 1352,
+   "classes_conn": 730,
+   "classes_selfdual": 42
+  }
+ ],
+ "a": [
+  {
+   "n": 3,
+   "labelled": 3,
+   "classes_nauty": 3,
+   "classes_brute": 3,
+   "classes_conn": 3,
+   "classes_selfdual": 1
+  },
+  {
+   "n": 4,
+   "labelled": 5,
+   "classes_nauty": 5,
+   "classes_brute": 5,
+   "classes_conn": 5,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 5,
+   "labelled": 8,
+   "classes_nauty": 8,
+   "classes_brute": 8,
+   "classes_conn": 8,
+   "classes_selfdual": 2
+  },
+  {
+   "n": 6,
+   "labelled": 13,
+   "classes_nauty": 13,
+   "classes_brute": 13,
+   "classes_conn": 13,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 7,
+   "labelled": 21,
+   "classes_nauty": 21,
+   "classes_brute": 21,
+   "classes_conn": 21,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 8,
+   "labelled": 34,
+   "classes_nauty": 34,
+   "classes_conn": 34,
+   "classes_selfdual": 8
+  },
+  {
+   "n": 9,
+   "labelled": 55,
+   "classes_nauty": 55,
+   "classes_conn": 55,
+   "classes_selfdual": 5
+  }
+ ],
+ "b": [
+  {
+   "n": 3,
+   "labelled": 3,
+   "classes_nauty": 2,
+   "classes_brute": 2,
+   "classes_conn": 0,
+   "classes_selfdual": 2
+  },
+  {
+   "n": 4,
+   "labelled": 6,
+   "classes_nauty": 3,
+   "classes_brute": 3,
+   "classes_conn": 0,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 5,
+   "labelled": 16,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 0,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 6,
+   "labelled": 40,
+   "classes_nauty": 20,
+   "classes_brute": 20,
+   "classes_conn": 0,
+   "classes_selfdual": 8
+  },
+  {
+   "n": 7,
+   "labelled": 112,
+   "classes_nauty": 41,
+   "classes_brute": 41,
+   "classes_conn": 0,
+   "classes_selfdual": 7
+  },
+  {
+   "n": 8,
+   "labelled": 314,
+   "classes_nauty": 106,
+   "classes_conn": 0,
+   "classes_selfdual": 18
+  },
+  {
+   "n": 9,
+   "labelled": 900,
+   "classes_nauty": 283,
+   "classes_conn": 0,
+   "classes_selfdual": 15
+  }
+ ],
+ "c": [
+  {
+   "n": 3,
+   "labelled": 4,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 2,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 10,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 6,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 5,
+   "labelled": 28,
+   "classes_nauty": 24,
+   "classes_brute": 24,
+   "classes_conn": 17,
+   "classes_selfdual": 7
+  },
+  {
+   "n": 6,
+   "labelled": 80,
+   "classes_nauty": 67,
+   "classes_brute": 67,
+   "classes_conn": 47,
+   "classes_selfdual": 16
+  },
+  {
+   "n": 7,
+   "labelled": 244,
+   "classes_nauty": 195,
+   "classes_brute": 195,
+   "classes_conn": 139,
+   "classes_selfdual": 23
+  },
+  {
+   "n": 8,
+   "labelled": 774,
+   "classes_nauty": 598,
+   "classes_conn": 429,
+   "classes_selfdual": 49
+  },
+  {
+   "n": 9,
+   "labelled": 2524,
+   "classes_nauty": 1888,
+   "classes_conn": 1362,
+   "classes_selfdual": 76
+  }
+ ],
+ "d": [
+  {
+   "n": 3,
+   "labelled": 4,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 2,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 10,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 6,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 5,
+   "labelled": 28,
+   "classes_nauty": 24,
+   "classes_brute": 24,
+   "classes_conn": 17,
+   "classes_selfdual": 7
+  },
+  {
+   "n": 6,
+   "labelled": 80,
+   "classes_nauty": 67,
+   "classes_brute": 67,
+   "classes_conn": 47,
+   "classes_selfdual": 16
+  },
+  {
+   "n": 7,
+   "labelled": 244,
+   "classes_nauty": 195,
+   "classes_brute": 195,
+   "classes_conn": 139,
+   "classes_selfdual": 23
+  },
+  {
+   "n": 8,
+   "labelled": 774,
+   "classes_nauty": 598,
+   "classes_conn": 429,
+   "classes_selfdual": 49
+  },
+  {
+   "n": 9,
+   "labelled": 2524,
+   "classes_nauty": 1888,
+   "classes_conn": 1362,
+   "classes_selfdual": 76
+  }
+ ],
+ "e": [
+  {
+   "n": 3,
+   "labelled": 3,
+   "classes_nauty": 2,
+   "classes_brute": 2,
+   "classes_conn": 0,
+   "classes_selfdual": 2
+  },
+  {
+   "n": 4,
+   "labelled": 5,
+   "classes_nauty": 3,
+   "classes_brute": 3,
+   "classes_conn": 0,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 5,
+   "labelled": 8,
+   "classes_nauty": 3,
+   "classes_brute": 3,
+   "classes_conn": 0,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 6,
+   "labelled": 13,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 0,
+   "classes_selfdual": 4
+  },
+  {
+   "n": 7,
+   "labelled": 21,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 0,
+   "classes_selfdual": 4
+  },
+  {
+   "n": 8,
+   "labelled": 34,
+   "classes_nauty": 5,
+   "classes_conn": 0,
+   "classes_selfdual": 5
+  },
+  {
+   "n": 9,
+   "labelled": 55,
+   "classes_nauty": 5,
+   "classes_conn": 0,
+   "classes_selfdual": 5
+  }
+ ],
+ "f": [
+  {
+   "n": 3,
+   "labelled": 4,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 2,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 10,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 4,
+   "classes_selfdual": 6
+  },
+  {
+   "n": 5,
+   "labelled": 28,
+   "classes_nauty": 21,
+   "classes_brute": 21,
+   "classes_conn": 10,
+   "classes_selfdual": 9
+  },
+  {
+   "n": 6,
+   "labelled": 80,
+   "classes_nauty": 53,
+   "classes_brute": 53,
+   "classes_conn": 24,
+   "classes_selfdual": 17
+  },
+  {
+   "n": 7,
+   "labelled": 244,
+   "classes_nauty": 133,
+   "classes_brute": 133,
+   "classes_conn": 60,
+   "classes_selfdual": 24
+  },
+  {
+   "n": 8,
+   "labelled": 774,
+   "classes_nauty": 361,
+   "classes_conn": 162,
+   "classes_selfdual": 44
+  },
+  {
+   "n": 9,
+   "labelled": 2524,
+   "classes_nauty": 995,
+   "classes_conn": 442,
+   "classes_selfdual": 64
+  }
+ ],
+ "g": [
+  {
+   "n": 3,
+   "labelled": 4,
+   "classes_nauty": 4,
+   "classes_brute": 4,
+   "classes_conn": 2,
+   "classes_selfdual": 3
+  },
+  {
+   "n": 4,
+   "labelled": 10,
+   "classes_nauty": 9,
+   "classes_brute": 9,
+   "classes_conn": 4,
+   "classes_selfdual": 6
+  },
+  {
+   "n": 5,
+   "labelled": 28,
+   "classes_nauty": 21,
+   "classes_brute": 21,
+   "classes_conn": 10,
+   "classes_selfdual": 9
+  },
+  {
+   "n": 6,
+   "labelled": 80,
+   "classes_nauty": 53,
+   "classes_brute": 53,
+   "classes_conn": 24,
+   "classes_selfdual": 17
+  },
+  {
+   "n": 7,
+   "labelled": 244,
+   "classes_nauty": 133,
+   "classes_brute": 133,
+   "classes_conn": 60,
+   "classes_selfdual": 24
+  },
+  {
+   "n": 8,
+   "labelled": 774,
+   "classes_nauty": 361,
+   "classes_conn": 162,
+   "classes_selfdual": 44
+  },
+  {
+   "n": 9,
+   "labelled": 2524,
+   "classes_nauty": 995,
+   "classes_conn": 442,
+   "classes_selfdual": 64
+  }
+ ]
+}

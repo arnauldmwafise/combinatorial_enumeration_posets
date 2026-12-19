@@ -1,6 +1,5 @@
-﻿numpy
-networkx
-joblib
-matplotlib
-pytest
-# For GPU Clusters: Install cupy, cugraph, and cudf via RAPIDS conda environments
+numpy>=1.22        # required: the package src/posetmatrices (procedures of Sections 2 and 3)
+pytest>=7          # test suite (tests/)
+sympy>=1.12        # scripts/check_formulas.py and depth_code/proof_check (exact series expansions)
+pynauty>=2.8       # iso/indep_*.py: independent Python checks of Section 4
+# The old code in legacy/ (not needed for the paper) additionally uses networkx, joblib and matplotlib.

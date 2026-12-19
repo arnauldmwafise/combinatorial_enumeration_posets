@@ -1,0 +1,15 @@
+n=2 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=2 time=0.0s
+n=3 SL_lab=0 SL_any=0 SL_all=0 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=0 SE_any=0 SE_all=0 SL_iso=0 SR_iso=0 DD_iso=0 classes=4 time=0.0s
+n=4 SL_lab=1 SL_any=1 SL_all=1 SR_lab=0 SR_any=0 SR_all=0 DD_lab=0 DD_any=0 DD_all=0 SE_lab=1 SE_any=1 SE_all=1 SL_iso=0 SR_iso=0 DD_iso=0 classes=9 time=0.0s
+n=5 SL_lab=3 SL_any=2 SL_all=2 SR_lab=1 SR_any=1 SR_all=1 DD_lab=0 DD_any=0 DD_all=0 SE_lab=4 SE_any=3 SE_all=3 SL_iso=0 SR_iso=0 DD_iso=0 classes=24 time=0.0s
+n=6 SL_lab=11 SL_any=8 SL_all=7 SR_lab=3 SR_any=2 SR_all=2 DD_lab=0 DD_any=0 DD_all=0 SE_lab=14 SE_any=10 SE_all=9 SL_iso=2 SR_iso=0 DD_iso=0 classes=67 time=0.0s
+n=7 SL_lab=33 SL_any=26 SL_all=23 SR_lab=13 SR_any=10 SR_all=9 DD_lab=0 DD_any=0 DD_all=0 SE_lab=46 SE_any=36 SE_all=32 SL_iso=12 SR_iso=4 DD_iso=0 classes=195 time=0.0s
+n=8 SL_lab=107 SL_any=81 SL_all=77 SR_lab=45 SR_any=36 SR_all=33 DD_lab=0 DD_any=0 DD_all=0 SE_lab=152 SE_any=117 SE_all=110 SL_iso=53 SR_iso=20 DD_iso=0 classes=598 time=0.0s
+n=9 SL_lab=335 SL_any=248 SL_all=241 SR_lab=155 SR_any=120 SR_all=116 DD_lab=0 DD_any=0 DD_all=0 SE_lab=490 SE_any=368 SE_all=357 SL_iso=192 SR_iso=84 DD_iso=0 classes=1888 time=0.0s
+n=10 SL_lab=1077 SL_any=773 SL_all=764 SR_lab=509 SR_any=383 SR_all=376 DD_lab=0 DD_any=0 DD_all=0 SE_lab=1586 SE_any=1156 SE_all=1140 SL_iso=669 SR_iso=304 DD_iso=0 classes=6093 time=0.0s
+n=11 SL_lab=3511 SL_any=2449 SL_all=2436 SR_lab=1689 SR_any=1229 SR_all=1220 DD_lab=0 DD_any=0 DD_all=0 SE_lab=5200 SE_any=3678 SE_all=3656 SL_iso=2251 SR_iso=1073 DD_iso=0 classes=20008 time=0.2s
+n=12 SL_lab=11675 SL_any=7900 SL_all=7885 SR_lab=5647 SR_any=3983 SR_all=3970 DD_lab=0 DD_any=0 DD_all=0 SE_lab=17322 SE_any=11883 SE_all=11855 SL_iso=7542 SR_iso=3667 DD_iso=0 classes=66619 time=0.8s
+n=13 SL_lab=39413 SL_any=25890 SL_all=25870 SR_lab=19145 SR_any=13082 SR_all=13067 DD_lab=0 DD_any=0 DD_all=0 SE_lab=58558 SE_any=38972 SE_all=38937 SL_iso=25207 SR_iso=12480 DD_iso=0 classes=224344 time=3.1s
+n=14 SL_lab=134935 SL_any=86012 SL_all=85989 SR_lab=65673 SR_any=43502 SR_all=43482 DD_lab=0 DD_any=0 DD_all=0 SE_lab=200608 SE_any=129514 SE_all=129471 SL_iso=84757 SR_iso=42308 DD_iso=0 classes=762746 time=13.0s
+n=15 SL_lab=467367 SL_any=289056 SL_all=289027 SR_lab=227807 SR_any=146272 SR_all=146249 DD_lab=0 DD_any=0 DD_all=0 SE_lab=695174 SE_any=435328 SE_all=435276 SL_iso=286621 SR_iso=144009 DD_iso=0 classes=2614503 time=54.7s
+n=16 SL_lab=1635137 SL_any=980977 SL_all=980945 SR_lab=797797 SR_any=496559 SR_all=496530 DD_lab=0 DD_any=0 DD_all=0 SE_lab=2432934 SE_any=1477536 SE_all=1477475 SL_iso=976419 SR_iso=492092 DD_iso=0 classes=9025341 time=221.2s

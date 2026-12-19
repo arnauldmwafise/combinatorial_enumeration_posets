@@ -1,0 +1,15 @@
+n=2 labelled=2 labelled_conn=1 classes=2 classes_conn=1 classes_selfdual=2 classes_selfdual_conn=1 time=0.0s
+n=3 labelled=3 labelled_conn=3 classes=3 classes_conn=3 classes_selfdual=1 classes_selfdual_conn=1 time=0.0s
+n=4 labelled=5 labelled_conn=5 classes=5 classes_conn=5 classes_selfdual=3 classes_selfdual_conn=3 time=0.0s
+n=5 labelled=8 labelled_conn=8 classes=8 classes_conn=8 classes_selfdual=2 classes_selfdual_conn=2 time=0.0s
+n=6 labelled=13 labelled_conn=13 classes=13 classes_conn=13 classes_selfdual=5 classes_selfdual_conn=5 time=0.0s
+n=7 labelled=21 labelled_conn=21 classes=21 classes_conn=21 classes_selfdual=3 classes_selfdual_conn=3 time=0.0s
+n=8 labelled=34 labelled_conn=34 classes=34 classes_conn=34 classes_selfdual=8 classes_selfdual_conn=8 time=0.0s
+n=9 labelled=55 labelled_conn=55 classes=55 classes_conn=55 classes_selfdual=5 classes_selfdual_conn=5 time=0.0s
+n=10 labelled=89 labelled_conn=89 classes=89 classes_conn=89 classes_selfdual=13 classes_selfdual_conn=13 time=0.0s
+n=11 labelled=144 labelled_conn=144 classes=144 classes_conn=144 classes_selfdual=8 classes_selfdual_conn=8 time=0.0s
+n=12 labelled=233 labelled_conn=233 classes=233 classes_conn=233 classes_selfdual=21 classes_selfdual_conn=21 time=0.0s
+n=13 labelled=377 labelled_conn=377 classes=377 classes_conn=377 classes_selfdual=13 classes_selfdual_conn=13 time=0.0s
+n=14 labelled=610 labelled_conn=610 classes=610 classes_conn=610 classes_selfdual=34 classes_selfdual_conn=34 time=0.0s
+n=15 labelled=987 labelled_conn=987 classes=987 classes_conn=987 classes_selfdual=21 classes_selfdual_conn=21 time=0.0s
+n=16 labelled=1597 labelled_conn=1597 classes=1597 classes_conn=1597 classes_selfdual=55 classes_selfdual_conn=55 time=0.1s

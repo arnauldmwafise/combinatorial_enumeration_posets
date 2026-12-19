@@ -1,0 +1,7 @@
+A general n<=11 wall=.754688250 s peakRSS=65028 KB
+A general n<=12 wall=5.186047454 s peakRSS=458016 KB
+A general n<=13 wall=30.975347102 s peakRSS=1539984 KB
+B general n<=11 wall=.963452980 s peakRSS=1492 KB
+B general n<=12 wall=5.340787209 s peakRSS=1492 KB
+B general n<=13 wall=30.662373128 s peakRSS=1492 KB
+B general n<=14 wall=178.1 s peakRSS=1492 KB

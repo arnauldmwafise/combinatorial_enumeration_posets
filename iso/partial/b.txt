@@ -1,0 +1,15 @@
+n=2 members=2 disconnected=1 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=3 members=3 disconnected=3 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=4 members=6 disconnected=6 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=5 members=16 disconnected=16 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=6 members=40 disconnected=40 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=7 members=112 disconnected=112 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=8 members=314 disconnected=314 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=9 members=900 disconnected=900 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=10 members=2634 disconnected=2634 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=11 members=7844 disconnected=7844 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=12 members=23680 disconnected=23680 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.1s
+n=13 members=72316 disconnected=72316 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.4s
+n=14 members=223038 disconnected=223038 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=1.5s
+n=15 members=693748 disconnected=693748 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=5.4s
+n=16 members=2173702 disconnected=2173702 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=20.2s

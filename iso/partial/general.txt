@@ -1,0 +1,12 @@
+n=2 members=2 disconnected=1 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=3 members=6 disconnected=3 pSL_lab=1 pSL_any=1 pSL_all=1 pSR_lab=1 pSR_any=1 pSR_all=1 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=2 pSE_any=2 pSE_all=2 pDD_mismatch=0 time=0.0s
+n=4 members=22 disconnected=11 pSL_lab=4 pSL_any=3 pSL_all=3 pSR_lab=4 pSR_any=3 pSR_all=3 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=9 pSE_any=7 pSE_all=7 pDD_mismatch=0 time=0.0s
+n=5 members=90 disconnected=45 pSL_lab=15 pSL_any=9 pSL_all=9 pSR_lab=15 pSR_any=9 pSR_all=9 pDD_lab=3 pDD_any=2 pDD_all=2 pSE_lab=33 pSE_any=20 pSE_all=20 pDD_mismatch=0 time=0.0s
+n=6 members=394 disconnected=197 pSL_lab=60 pSL_any=27 pSL_all=27 pSR_lab=60 pSR_any=27 pSR_all=27 pDD_lab=11 pDD_any=6 pDD_all=6 pSE_lab=131 pSE_any=60 pSE_all=60 pDD_mismatch=0 time=0.0s
+n=7 members=1806 disconnected=903 pSL_lab=257 pSL_any=91 pSL_all=91 pSR_lab=257 pSR_any=91 pSR_all=91 pDD_lab=45 pDD_any=18 pDD_all=18 pSE_lab=559 pSE_any=200 pSE_all=200 pDD_mismatch=0 time=0.0s
+n=8 members=8558 disconnected=4279 pSL_lab=1160 pSL_any=318 pSL_all=318 pSR_lab=1160 pSR_any=318 pSR_all=318 pDD_lab=197 pDD_any=64 pDD_all=64 pSE_lab=2517 pSE_any=700 pSE_all=700 pDD_mismatch=0 time=0.0s
+n=9 members=41586 disconnected=20793 pSL_lab=5439 pSL_any=1174 pSL_all=1174 pSR_lab=5439 pSR_any=1174 pSR_all=1174 pDD_lab=903 pDD_any=227 pDD_all=227 pSE_lab=11781 pSE_any=2575 pSE_all=2575 pDD_mismatch=0 time=0.1s
+n=10 members=206098 disconnected=103049 pSL_lab=26232 pSL_any=4454 pSL_all=4454 pSR_lab=26232 pSR_any=4454 pSR_all=4454 pDD_lab=4279 pDD_any=856 pDD_all=856 pSE_lab=56743 pSE_any=9764 pSE_all=9764 pDD_mismatch=0 time=0.6s
+n=11 members=1037718 disconnected=518859 pSL_lab=129281 pSL_any=17339 pSL_all=17339 pSR_lab=129281 pSR_any=17339 pSR_all=17339 pDD_lab=20793 pDD_any=3280 pDD_all=3280 pSE_lab=279355 pSE_any=37958 pSE_all=37958 pDD_mismatch=0 time=3.5s
+n=12 members=5293446 disconnected=2646723 pSL_lab=648140 pSL_any=68681 pSL_all=68681 pSR_lab=648140 pSR_any=68681 pSR_all=68681 pDD_lab=103049 pDD_any=12885 pDD_all=12885 pSE_lab=1399329 pSE_any=150247 pSE_all=150247 pDD_mismatch=0 time=21.0s
+n=13 members=27297738 disconnected=13648869 pSL_lab=3294863 pSL_any=276225 pSL_all=276225 pSR_lab=3294863 pSR_any=276225 pSR_all=276225 pDD_lab=518859 pDD_any=51342 pDD_all=51342 pSE_lab=7108585 pSE_any=603792 pSE_all=603792 pDD_mismatch=0 time=127.1s

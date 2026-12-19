@@ -1,0 +1,13 @@
+n=2 total=1
+n=3 total=2 connected=2 selfdual=0 selfdual_conn=0 time=0.00s
+n=4 total=6 connected=6 selfdual=2 selfdual_conn=2 time=0.00s
+n=5 total=22 connected=22 selfdual=0 selfdual_conn=0 time=0.00s
+n=6 total=90 connected=90 selfdual=6 selfdual_conn=6 time=0.00s
+n=7 total=394 connected=394 selfdual=0 selfdual_conn=0 time=0.00s
+n=8 total=1806 connected=1806 selfdual=22 selfdual_conn=22 time=0.00s
+n=9 total=8558 connected=8558 selfdual=0 selfdual_conn=0 time=0.00s
+n=10 total=41586 connected=41586 selfdual=90 selfdual_conn=90 time=0.02s
+n=11 total=206098 connected=206098 selfdual=0 selfdual_conn=0 time=0.13s
+n=12 total=1037718 connected=1037718 selfdual=394 selfdual_conn=394 time=0.75s
+n=13 total=5293446 connected=5293446 selfdual=0 selfdual_conn=0 time=4.86s
+n=14 total=27297738 connected=27297738 selfdual=1806 selfdual_conn=1806 time=28.35s

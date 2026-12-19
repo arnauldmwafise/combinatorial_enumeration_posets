@@ -1,0 +1,1 @@
+n=9 labelled=116473461 labelled_conn=90847421 classes=183231 classes_conn=163341 classes_selfdual=1521 classes_selfdual_conn=905 time=110.9s

@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+# manuscript sources are kept private until publication
+paper/

@@ -1,0 +1,12 @@
+n=2 members=2 disconnected=1 pSL_lab=0 pSL_any=0 pSL_all=0 pSR_lab=0 pSR_any=0 pSR_all=0 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=0 pSE_any=0 pSE_all=0 pDD_mismatch=0 time=0.0s
+n=3 members=6 disconnected=3 pSL_lab=1 pSL_any=1 pSL_all=1 pSR_lab=1 pSR_any=1 pSR_all=1 pDD_lab=0 pDD_any=0 pDD_all=0 pSE_lab=2 pSE_any=2 pSE_all=2 pDD_mismatch=0 time=0.0s
+n=4 members=22 disconnected=11 pSL_lab=4 pSL_any=3 pSL_all=3 pSR_lab=2 pSR_any=2 pSR_all=2 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=7 pSE_any=6 pSE_all=6 pDD_mismatch=0 time=0.0s
+n=5 members=90 disconnected=45 pSL_lab=15 pSL_any=9 pSL_all=9 pSR_lab=3 pSR_any=3 pSR_all=3 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=19 pSE_any=13 pSE_all=13 pDD_mismatch=0 time=0.0s
+n=6 members=394 disconnected=197 pSL_lab=60 pSL_any=27 pSL_all=27 pSR_lab=4 pSR_any=4 pSR_all=4 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=65 pSE_any=32 pSE_all=32 pDD_mismatch=0 time=0.0s
+n=7 members=1806 disconnected=903 pSL_lab=257 pSL_any=91 pSL_all=91 pSR_lab=5 pSR_any=5 pSR_all=5 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=263 pSE_any=97 pSE_all=97 pDD_mismatch=0 time=0.0s
+n=8 members=8558 disconnected=4279 pSL_lab=1160 pSL_any=318 pSL_all=318 pSR_lab=6 pSR_any=6 pSR_all=6 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=1167 pSE_any=325 pSE_all=325 pDD_mismatch=0 time=0.0s
+n=9 members=41586 disconnected=20793 pSL_lab=5439 pSL_any=1174 pSL_all=1174 pSR_lab=7 pSR_any=7 pSR_all=7 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=5447 pSE_any=1182 pSE_all=1182 pDD_mismatch=0 time=0.1s
+n=10 members=206098 disconnected=103049 pSL_lab=26232 pSL_any=4454 pSL_all=4454 pSR_lab=8 pSR_any=8 pSR_all=8 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=26241 pSE_any=4463 pSE_all=4463 pDD_mismatch=0 time=0.5s
+n=11 members=1037718 disconnected=518859 pSL_lab=129281 pSL_any=17339 pSL_all=17339 pSR_lab=9 pSR_any=9 pSR_all=9 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=129291 pSE_any=17349 pSE_all=17349 pDD_mismatch=0 time=3.5s
+n=12 members=5293446 disconnected=2646723 pSL_lab=648140 pSL_any=68681 pSL_all=68681 pSR_lab=10 pSR_any=10 pSR_all=10 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=648151 pSE_any=68692 pSE_all=68692 pDD_mismatch=0 time=20.5s
+n=13 members=27297738 disconnected=13648869 pSL_lab=3294863 pSL_any=276225 pSL_all=276225 pSR_lab=11 pSR_any=11 pSR_all=11 pDD_lab=1 pDD_any=1 pDD_all=1 pSE_lab=3294875 pSE_any=276237 pSE_all=276237 pDD_mismatch=0 time=119.7s

@@ -1,4 +1,35 @@
-[tool.pytest.ini_options]
-pythonpath = [
-  "src"
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posetmatrices"
+version = "2.0.0"
+description = "Enumeration of operadically generated poset matrices: reference implementation of 'Computational and combinatorial enumeration of poset matrices'"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Arnauld Mesinga Mwafise", email = "arnauldmesinga@gmail.com"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+keywords = ["poset", "poset matrix", "operad", "Schroeder numbers", "enumeration", "reverse search"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Mathematics",
 ]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+formulas = ["sympy>=1.12"]
+iso = ["pynauty>=2.8"]
+
+[project.urls]
+Homepage = "https://github.com/arnauldmwafise/combinatorial_enumeration_posets"
+Paper = "https://osf.io/preprints/osf/vg7pr_v1"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

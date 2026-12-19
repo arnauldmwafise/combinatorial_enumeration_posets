@@ -1,0 +1,13 @@
+n=4 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=5 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=6 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=7 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=8 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=9 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=10 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=11 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=12 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=13 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=14 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=15 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
+n=16 | total_lab=0 total_unl=0 bal_lab=0 bal_unl=0 full_check=0
