@@ -7,17 +7,17 @@ for Method A).
 
 | quantity | range | methods | proof |
 |---|---|---|---|
-| `G_n(□)`, `G_n(▽)`, `G_n(△)`: total, connected, F-symmetric | `n ≤ 13` (A), `n ≤ 15` (B), `n ≤ 9` (Python) | A, B, Python, formulas | Theorems 5.3, 5.6, 6.2 |
+| `G_n(□)`, `G_n(▽)`, `G_n(△)`: total, connected, F-symmetric | `n ≤ 13` (A), `n ≤ 15` (B), `n ≤ 9` (Python) | A, B, Python, formulas | Theorems 2.8, 2.14, 3.2, Corollary 2.16 |
 | F-symmetric members of `G_n(▽)` | `n ≤ 15` | A, B, Python | computational observation |
 | `G(▽) ∩ G(△)` | `n ≤ 9` (as sets) | Python | computational observation |
-| `G_n(◇)` total, connected | `n ≤ 14` | A, Python (`n ≤ 9`), formulas | Theorem 2.24 |
-| `G_n(◇)` F-symmetric | `n ≤ 14` | A, formulas | Proposition 3.4 (odd), Conjecture 3.5 (even) |
-| rules (a), (e) | `n ≤ 16` | A, Python (`n ≤ 13`), formulas | Theorem 2.26 |
-| rules (b), (c), (d), (f), (g) | `n ≤ 16` | A, Python (`n ≤ 13`) | Theorem 2.29 (structure) |
-| cut-pair factorisation (8.1) | `n ≤ 11` | Python (`scripts/` and tests) | open (Problem 8.4) |
-| right growth, two-sided closure (Table 2) | `n ≤ 9` / `n ≤ 8` | Python | Theorem 2.9 (□) |
+| `G_n(◇)` total, connected | `n ≤ 14` | A, Python (`n ≤ 9`), formulas | Theorem 2.26 |
+| `G_n(◇)` F-symmetric | `n ≤ 14` | A, formulas | Proposition 3.3 (odd), Theorem 3.4 (even) |
+| rules (a), (e) | `n ≤ 16` | A, Python (`n ≤ 13`), formulas | Theorem 2.28 |
+| rules (b), (c), (d), (f), (g) | `n ≤ 16` | A, Python (`n ≤ 13`) | Theorem 2.31 (structure), Theorem 2.32 ((c), (d)) |
+| cut-pair factorisation (2.44) | `n ≤ 11` | Python (`scripts/` and tests) | proved for (c), (d) (Theorem 2.32); observed for (f), (g) |
+| right growth, two-sided closure (Table 2) | `n ≤ 9` / `n ≤ 8` | Python | Theorems 2.3, 2.10 (□) |
 | semi-left/right, double dualizable (□) | `n ≤ 10` | Python, original classifier (`n ≤ 8`) | Theorem 3.19 |
-| isomorphism classes (Table 6) | `n ≤ 8` | Python + exhaustive isomorphism tests | — |
+| isomorphism classes (Section 4, Tables 5–24) | `n ≤ 16` (`n ≤ 18` for Tables 23–24) | nauty (`iso/`), independent Python checks | Theorems 4.5–4.20 |
 | the two missing posets of order 5 | `n = 5` | Python (all 63 posets generated from scratch) | supplementary computation, not in the paper |
 
 ## Timings (2-core virtual machine, 7 GB RAM, no GPU)

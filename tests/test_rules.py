@@ -1,4 +1,4 @@
-"""Section 2: validity, duality (Proposition 2.2) and operad axioms (Proposition 2.3)."""
+"""Section 2: validity, duality (EJC paper, Theorem 10) and operad axioms (EJC paper)."""
 import itertools
 
 import pytest

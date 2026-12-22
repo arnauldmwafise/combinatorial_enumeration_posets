@@ -1,4 +1,4 @@
-"""The eleven partial compositions of poset matrices (Table 1 of the paper).
+"""The eleven partial compositions of poset matrices (Table 3 of the paper).
 
 For ``A`` of order ``n``, ``B`` of order ``m`` and a position ``1 <= i <= n``,
 ``compose(A, B, i, rule)`` returns the block matrix
@@ -39,7 +39,7 @@ RULES: Tuple[str, ...] = ("general", "min", "max", "boundary", "a", "b", "c", "d
 EXTREMAL = ("general", "min", "max", "boundary")
 BLOCK_CONSTANT = ("a", "b", "c", "d", "e", "f", "g")
 OPERADIC = ("general", "min", "max")
-#: Proposition 2.2: (A o_i B)^F = A^F o*_{n+1-i} B^F with o* = DUAL[o].
+#: Duality theorem of the EJC paper (Theorem 10): (A o_i B)^F = A^F o*_{n+1-i} B^F with o* = DUAL[o].
 DUAL: Dict[str, str] = {"general": "general", "min": "max", "max": "min", "boundary": "boundary",
                         "a": "a", "b": "b", "c": "d", "d": "c", "e": "e", "f": "g", "g": "f"}
 #: Poset description of the block-constant rules (P = P_A, Q = P_B).

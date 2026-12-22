@@ -40,13 +40,13 @@ strictly lower parts of rows `2..n` into `n(n−1)/2 ≤ 120` bits, plus a senti
 mark empty hash slots.
 
 Composition (`compose` in both languages) builds every row with `O(1)` word operations
-(Lemma 4.1(ii)). For `a > i` the new row is `X_a | V_a | ((ρ_a >> i) << (i + m − 1))`.
+(one word operation per row). For `a > i` the new row is `X_a | V_a | ((ρ_a >> i) << (i + m − 1))`.
 
 ## Reverse search (pmrs)
 
 `visit(A)` records statistics and, if `n < NMAX`, forms the `2n` children `A ∘ᵢ β`. A child `M` is
 accepted iff no decomposition pair `(j, β') > (i, β)` exists, scanning `j` downwards with `C₂ > I₂`.
-A pair is tested by contraction (Lemma 4.4), recomposition and comparison, each `O(n)`. Correctness is
+A pair is tested by contraction, recomposition and comparison, each `O(n)`. Correctness is
 documented in this file; it is a supplementary tool not used for the tables of the paper.
 
 ## Adding a rule

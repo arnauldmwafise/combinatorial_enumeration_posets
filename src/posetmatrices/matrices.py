@@ -5,7 +5,7 @@ naturally labelled poset on ``{1, ..., n}``: ``M[j][k] = 1`` iff ``k <= j`` in t
 Throughout the package a poset matrix is a tuple ``rows`` of ``n`` Python integers,
 with 0-based labels: bit ``k`` of ``rows[j]`` is the entry ``M[j][k]``. Thus
 ``rows[j]`` is the bitmask of the principal down-set of ``j`` (it always contains bit
-``j``). This is the representation of Section 4.1 of the paper; Python integers make
+``j``). This is the representation of Section 2.1.1 of the paper; Python integers make
 it valid for every order.
 
 All functions are pure, i.e. they never modify their arguments.

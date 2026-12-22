@@ -1,4 +1,4 @@
-"""Structure theorems of Sections 3, 5, 6, 7, 8 checked on all members of small order."""
+"""Structure theorems of Sections 2 and 3 checked on all members of small order."""
 import pytest
 
 from posetmatrices import (C2, I2, closure, compose, flip, is_connected, left_growth, right_growth)
@@ -92,7 +92,7 @@ def test_theorem_7_8_box_decomposition():
         built = {box(D, alpha, (1,), 1) for (D, alpha) in A[n - 1]}
         assert built == gc[n]                              # (L, alpha) -> L [x] point is onto
         assert len(built) == len(A[n - 1])                 # and injective
-    for m in range(1, 5):                                  # Proposition 7.10(ii)
+    for m in range(1, 5):                                  # Proposition 3.3(ii)
         for (D, alpha) in A[m]:
             beta = sum(1 << (m - 1 - j) for j in range(m) if (alpha >> j) & 1)
             M = box(D, alpha, flip(D), beta)

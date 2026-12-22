@@ -1,9 +1,9 @@
 """Structure theorems as algorithms: trees, decoders and the boundary decomposition.
 
-* alternating Schroeder trees and the evaluations Phi (general rule, Theorem 5.3)
-  and Psi (min rule, Theorem 6.2); decoders that invert them (Algorithm 4.8);
-* the up-flagged class A of Section 7 and the product D [x] E (Proposition 7.5);
-* the Fibonacci families of rules (a) and (e) (Theorem 8.1).
+* alternating Schroeder trees and the evaluations Phi (general rule, Theorem 2.8)
+  and Psi (min rule, Theorem 2.14); decoders that invert them (Section 2.2.2);
+* the up-flagged class A of Section 2.2.9 and the product D [x] E (Proposition 2.23);
+* the Fibonacci families of rules (a) and (e) (Theorem 2.28).
 
 A tree is either the string ``'.'`` (a leaf) or a pair ``(colour, children)`` with
 ``colour in {'S', 'P'}`` and a tuple of at least two children of the other colour.
@@ -71,7 +71,7 @@ def mirror(T: Tree) -> Tree:
 
 # ---------------------------------------------------------- general rule
 def phi(T: Tree) -> Matrix:
-    """Phi of Theorem 5.3: P -> direct sum, S -> ordinal sum."""
+    """Phi of Theorem 2.8: P -> direct sum, S -> ordinal sum."""
     if T == ".":
         return POINT
     c, ch = T
@@ -95,7 +95,7 @@ def _cuts(M: Matrix, kind: str) -> List[int]:
 
 
 def decode_isp(M: Matrix) -> Optional[Tree]:
-    """Algorithm 4.8 (DECODE): the alternating tree T with phi(T) = M, or None."""
+    """Decoder (Section 2.2.2): the alternating tree T with phi(T) = M, or None."""
     n = len(M)
     if n == 1:
         return "."
@@ -126,7 +126,7 @@ def omin(A: Matrix, B: Matrix) -> Matrix:
 
 
 def psi(T: Tree) -> Matrix:
-    """Psi of Theorem 6.2: P -> direct sum, S -> right-nested (+)_min."""
+    """Psi of Theorem 2.14: P -> direct sum, S -> right-nested (+)_min."""
     if T == ".":
         return POINT
     c, ch = T
@@ -142,7 +142,7 @@ def psi(T: Tree) -> Matrix:
 
 
 def decode_min(M: Matrix) -> Optional[Tree]:
-    """Inverse of psi (proof of Theorem 6.2); None if M is not in G(min)."""
+    """Inverse of psi (proof of Theorem 2.14); None if M is not in G(min)."""
     n = len(M)
     if n == 1:
         return "."
@@ -175,7 +175,7 @@ AObject = Tuple[Matrix, int]   # (poset matrix, bitmask of the active set alpha)
 
 
 def up_flagged(kmax: int) -> List[Set[AObject]]:
-    """The classes A_k, 1 <= k <= kmax, of Section 7 (index 0 unused)."""
+    """The classes A_k, 1 <= k <= kmax, of Section 2.2.9 (index 0 unused)."""
     out: List[Set[AObject]] = [set(), {(POINT, 1)}]
     for k in range(2, kmax + 1):
         S: Set[AObject] = set()
@@ -191,14 +191,14 @@ def up_flagged(kmax: int) -> List[Set[AObject]]:
 
 
 def box(D: Matrix, alpha: int, E: Matrix, beta: int) -> Matrix:
-    """D [x] E: cross relations alpha x beta (Section 7)."""
+    """D [x] E: cross relations alpha x beta (Definition 2.21)."""
     k = len(D)
     return tuple(D) + tuple((r << k) | (alpha if (beta >> j) & 1 else 0) for j, r in enumerate(E))
 
 
 # -------------------------------------------------------- rules (a), (e)
 def fibonacci_member(parts, rule: str) -> Matrix:
-    """Theorem 8.1: block sums for a composition into parts 1, 2."""
+    """Theorem 2.28: block sums for a composition into parts 1, 2."""
     if rule == "a":
         blocks, op = {1: POINT, 2: I2}, ordinal_sum
     elif rule == "e":

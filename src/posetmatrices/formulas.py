@@ -3,7 +3,7 @@
 No computer algebra is needed: every series is computed from its defining algebraic
 equation by integer recurrences or power-series arithmetic.  ``counts(rule, N)``
 returns, for every n <= N, the dictionary of proved (or, where marked, conjectured)
-values used in Tables 2-6 of the paper.
+values of Sections 2 and 3 of the paper.
 """
 from __future__ import annotations
 
@@ -60,7 +60,7 @@ def F_series(N: int) -> List[int]:
 
 # --------------------------------------------------------------- families
 def general_counts(N: int) -> Dict[int, Dict[str, int]]:
-    """Theorems 5.3, 5.6 and Proposition 5.7 (proved)."""
+    """Theorems 2.8, 3.2 and 3.19 (proved)."""
     r, s = large_schroeder(N), little_schroeder(N + 2)
     out = {}
     for n in range(2, N + 1):
@@ -73,7 +73,7 @@ def general_counts(N: int) -> Dict[int, Dict[str, int]]:
 
 
 def min_counts(N: int) -> Dict[int, Dict[str, int]]:
-    """Theorem 6.2 (proved) and Conjecture 6.4 (selfdual_conn, marked)."""
+    """Theorem 2.14 (proved); selfdual_conn is an observed closed form, not in the paper (marked)."""
     r, s = large_schroeder(N), little_schroeder(N)
     out = {}
     for n in range(2, N + 1):
@@ -83,7 +83,7 @@ def min_counts(N: int) -> Dict[int, Dict[str, int]]:
 
 
 def boundary_counts(N: int) -> Dict[int, Dict[str, int]]:
-    """Theorem 7.8 and Proposition 7.10 (proved); even symmetric values: Conjecture 7.11."""
+    """Theorem 2.26, Proposition 3.3 and Theorem 3.4 (all proved)."""
     F = F_series(N)
     c = [0] + [0] + [F[n - 1] for n in range(2, N + 1)]          # C(x) = x F(x)
     one_minus = [1] + [-(1 if n == 1 else 0) - c[n] for n in range(1, N + 1)]
@@ -96,13 +96,13 @@ def boundary_counts(N: int) -> Dict[int, Dict[str, int]]:
             d["selfdual"] = tot[(n - 1) // 2] if n >= 5 else 1
             d["selfdual_conn"] = 0
         else:
-            d["selfdual_conn [conjectural]"] = r[n // 2 - 1]
+            d["selfdual_conn"] = r[n // 2 - 1]
         out[n] = d
     return out
 
 
 def fibonacci_counts(N: int) -> Dict[int, Dict[str, int]]:
-    """Theorem 8.1 for rules (a) and (e)."""
+    """Theorem 2.28 for rules (a) and (e)."""
     f = fibonacci(N + 2)
     out = {}
     for n in range(2, N + 1):
@@ -112,7 +112,7 @@ def fibonacci_counts(N: int) -> Dict[int, Dict[str, int]]:
 
 
 def right_growth_general(N: int) -> Dict[int, int]:
-    """Theorem 3.3: 2x^2(1-x)/(1-4x+2x^2)."""
+    """Theorem 2.10: 2x^2(1-x)/(1-4x+2x^2)."""
     h = {2: 2, 3: 6}
     for n in range(4, N + 1):
         h[n] = 4 * h[n - 1] - 2 * h[n - 2]
@@ -128,4 +128,4 @@ def counts(rule: str, N: int) -> Dict[int, Dict[str, int]]:
         return boundary_counts(N)
     if rule in ("a", "e"):
         return fibonacci_counts(N)
-    raise ValueError(f"no closed form is known for rule {rule!r} (see Problem 8.4)")
+    raise ValueError(f"no closed form is known for rule {rule!r} (for (c) and (d) see Theorem 2.32)")

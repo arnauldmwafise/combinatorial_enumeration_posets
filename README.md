@@ -116,16 +116,16 @@ G_{n+1} = { A ∘ᵢ B : A ∈ G_n, 1 ≤ i ≤ n, B ∈ {I_2, C_2} }.
 Formulas, with `r_n` the large Schröder numbers ([A006318](https://oeis.org/A006318)) and `s_n` the
 little Schröder numbers ([A001003](https://oeis.org/A001003)):
 
-* **general □** (Theorem 2.7): `G_n(□)` = interval series–parallel matrices, in bijection with
+* **general □** (Theorem 2.8): `G_n(□)` = interval series–parallel matrices, in bijection with
   alternating Schröder trees; `|G_n| = r_{n-1}`, `|Gᶜ_n| = s_n`. The generated suboperad is the free product
-  `As ∨ As`. F-symmetric: `r_{⌊n/2⌋}`, connected F-symmetric: `s_{⌊n/2⌋+1}` (Theorem 3.3).
-* **min ▽ / max △** (Theorem 2.13): normal forms of the rewriting system `x∘₁x→x∘₂x`, `y∘₁y→y∘₂x`;
-  same counts as □. ⁽ᶜ⁾ The F-symmetric counts are conjectural closed forms (computational observation), verified for `n ≤ 15`.
-* **boundary ◇** (Theorem 2.24): height ≤ 2; connected members ↔ an up-flagged class 𝔄 with a
+  `As ∨ As`. F-symmetric: `r_{⌊n/2⌋}`, connected F-symmetric: `s_{⌊n/2⌋+1}` (Theorem 3.2).
+* **min ▽ / max △** (Theorem 2.14, Corollary 2.16): normal forms of the rewriting system `x∘₁x→x∘₂x`, `y∘₁y→y∘₂x`;
+  same counts as □. ⁽ᶜ⁾ The F-symmetric counts are closed forms observed computationally for `n ≤ 15`; they are not part of the paper.
+* **boundary ◇** (Theorem 2.26): height ≤ 2; connected members ↔ an up-flagged class 𝔄 with a
   `⊠`-decomposition; `|Gᶜ_n| = r_{n-2}`,
-  `Σ |G_n| xⁿ = 4x / (3 − 5x + √(1 − 6x + x²))`. F-symmetric: proved for odd `n`; for even `n` the
-  formula `r_{n/2-1}` (connected) is Conjecture 3.5, verified for `n ≤ 14`.
-* **(a), (e)** (Theorem 2.26): Fibonacci `F_{n+1}`; F-symmetric `F_{m+2}` (`n = 2m`), `F_{m+1}` (`n = 2m+1`).
+  `Σ |G_n| xⁿ = 4x / (3 − 5x + √(1 − 6x + x²))`. F-symmetric connected members: none for odd `n`
+  (Proposition 3.3) and `r_{n/2-1}` for even `n` (Theorem 3.4), also verified computationally for `n ≤ 14`.
+* **(a), (e)** (Theorem 2.28): Fibonacci `F_{n+1}`; F-symmetric `F_{m+2}` (`n = 2m`), `F_{m+1}` (`n = 2m+1`).
 * **semi-dualizable** statistics (Theorem 3.19): semi-left = semi-right
   `= Σ_{m=2}^{n-1} (s_m − s_{⌊m/2⌋+1})` (`0,2,10,52,238,1130,…`), double dualizable `= s_{n-2} − s_{⌊n/2⌋}`.
 
@@ -141,9 +141,11 @@ little Schröder numbers ([A001003](https://oeis.org/A001003)):
 | 14 | 223038 | 1196314 | 863856 | 332458 |
 | 16 | 2173702 | 15083058 | 10948230 | 4134828 |
 
-Proved (Theorem 2.29): for (c) and (f), `|G_{n+1}| = 2 Σᵢ |Πₙ(i)|` (cut pairs). Observed for `n ≤ 11`:
+Proved (Theorem 2.31): for (c) and (f), `|G_{n+1}| = 2 Σᵢ |Πₙ(i)|` (cut pairs). Observed for `n ≤ 11`:
 cut pairs factor as prefixes × suffixes, giving `|G_{n+1}| = 2 Σ p_k p_{n-1-k}` with
-`p = 1,1,2,5,13,38,117,373,1222,…`. The generating functions are open (Problem 8.4). Full table:
+`p = 1,1,2,5,13,38,117,373,1222,…`. For (c) and (d) this factorisation is proved, with
+`P(x) = Cat(x − x⁴)` (OEIS [A360271](https://oeis.org/A360271), Theorem 2.32); for (f) and (g) it is observed and
+no closed form is known. Full table:
 [`data/counts/counts.csv`](data/counts/counts.csv).
 
 ### 3.3 Isomorphism classes
@@ -261,13 +263,13 @@ from posetmatrices.formulas import counts
 
 M = compose(chain(3), C2, 2, "boundary")       # 1-based position, as in the paper
 fam = left_growth("general", 8)                 # dict n -> set of matrices
-assert {phi(T) for T in alternating_trees(8)} == fam[8]    # Theorem 2.7
+assert {phi(T) for T in alternating_trees(8)} == fam[8]    # Theorem 2.8
 print(counts("boundary", 12)[12])               # {'total': 1993377, 'connected': 1037718, ...}
 ```
 
 Modules: `matrices` (bitmask representation, sums, flip, connectivity), `rules` (the eleven rules,
-duality table), `generate` (left/right growth, closure, reverse search), `structure` (trees, the
-decoders of decoding, Section 2.2.2, the class 𝔄 and `⊠`, Fibonacci members), `statistics` (connectivity,
+duality table), `generate` (left/right growth, closure, reverse search), `structure` (trees and their
+decoders, Section 2.2.2, the class 𝔄 and `⊠`, Fibonacci members), `statistics` (connectivity,
 F-symmetry, semi-dualizability, ordinal sums), `formulas` (all closed forms as exact integer
 recurrences).
 

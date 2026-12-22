@@ -1,7 +1,7 @@
-"""Classification predicates used in the paper (Sections 5.2, 9).
+"""Classification predicates used in the paper (Section 3).
 
-The semi-dualizability notions of Section 3 of the paper, stated precisely
-in Section 5.2 of the paper:
+The semi-dualizability notions of Section 3 of the paper (Definitions 3.6,
+3.10 and 3.14):
 
 * ``d_L(M)``: largest d such that each of the last d elements lies above all elements
   with smaller labels (``M = M[1..n-d] (+) C_d``); ``d_R`` dually.

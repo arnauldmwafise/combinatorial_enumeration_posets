@@ -78,7 +78,7 @@ check('boundary connected (conn. init) = r(n-2)', bcon, Aconn_b, 'total')
 c_ = x + x*F; cs_ = x + F.subs(x, x**2)
 bsym = coeffs((c_.subs(x, x**2) + cs_)/(1 - c_.subs(x, x**2)) - x)
 bsymc = coeffs(F.subs(x, x**2))
-check('boundary selfdual&conn = r(m-1) at n=2m (conj.)', bsymc, A['boundary'], 'selfdual_conn', 3)
+check('boundary selfdual&conn = r(m-1) at n=2m (Theorem 3.4)', bsymc, A['boundary'], 'selfdual_conn', 3)
 check('boundary selfdual (palindromic components)', bsym, A['boundary'], 'selfdual')
 # ---------------- Theorem 1 (a), (e) -------------------------------------
 fib = coeffs(x/(1 - x - x**2))                     # F_n

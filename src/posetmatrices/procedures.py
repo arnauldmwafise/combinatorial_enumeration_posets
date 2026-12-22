@@ -86,7 +86,7 @@ def _blocks(A: Matrix, i: int):
 
 def compose(A: Matrix, B: Matrix, i: int, rule: str, max_B: Sequence[int] = None,
             min_B: Sequence[int] = None) -> Matrix:
-    """A o_i B for the eleven compositions of Table 2 (1-based position i).
+    """A o_i B for the eleven compositions of Table 3 (1-based position i).
 
     ``max_B`` / ``min_B`` are Max(B) / Min(B) when precomputed by the caller."""
     p, q = A.shape[0], B.shape[0]
@@ -111,7 +111,7 @@ BLOCK_TYPES: Dict[str, tuple] = {
 }
 RULES = ["general", "minimal", "maximal", "boundary"] + list(BLOCK_TYPES)
 
-# Model names used in the paper (Section 2.2, Table 2); theorem numbers refer to the EJC paper
+# Model names used in the paper (Section 2.2, Table 3); theorem numbers refer to the EJC paper
 MODEL_NAMES: Dict[str, str] = {
     "general":  "General Composition Model (Thm. 2)",
     "minimal":  "Minimal Variant Model (Thm. 7)",

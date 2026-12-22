@@ -1,9 +1,9 @@
-"""Generated families (Section 3) and the two generation algorithms (Section 4).
+"""Generated families and their generation (Section 2.1 of the paper).
 
-* :func:`left_growth`   -- Definition 3.1 / Algorithm 4.2 (breadth first, hashing)
-* :func:`right_growth`  -- the opposite direction (Theorem 3.3)
-* :func:`closure`       -- the two-sided closure (Proposition 3.2)
-* :func:`reverse_search` -- Algorithm 4.5 (no deduplication, O(n^2) memory)
+* :func:`left_growth`   -- Definition 2.1 / Procedure 1 (breadth first, hashing)
+* :func:`right_growth`  -- the opposite direction (Theorem 2.10)
+* :func:`closure`       -- the two-sided closure (Theorem 2.3)
+* :func:`reverse_search` -- reverse search (no deduplication, O(n^2) memory; not in the paper)
 """
 from __future__ import annotations
 
@@ -100,7 +100,7 @@ def canonical_pair(M: Matrix, rule: str) -> Optional[Tuple[int, Matrix]]:
 
 def reverse_search(rule: str, nmax: int, init: str = "all",
                    visit: Optional[Callable[[Matrix], None]] = None) -> Dict[int, int]:
-    """Algorithm 4.5.  Calls ``visit`` once on every member of G_n, 2 <= n <= nmax,
+    """Reverse search (not in the paper).  Calls ``visit`` once on every member of G_n, 2 <= n <= nmax,
     and returns the counts.  Valid for rules with property (H): general, min, max."""
     if rule not in OPERADIC:
         raise ValueError("reverse search requires property (H): rules general, min, max")
