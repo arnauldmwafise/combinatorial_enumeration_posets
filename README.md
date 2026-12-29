@@ -367,4 +367,8 @@ Please cite the paper and the software (see [`CITATION.cff`](CITATION.cff)). MIT
 }
 ```
 
-The operadic framework is joint work with G.-S. Cheon, H. J. Choi and S. Giraudo.
+The eleven partial compositions implemented here were introduced in
+
+> G.-S. Cheon, H. J. Choi, S. Giraudo and A. M. Mwafise, *Operads of poset matrices*,
+> Electronic Journal of Combinatorics 33(2) (2026), Paper No. 2.37,
+> [doi:10.37236/14396](https://doi.org/10.37236/14396).
