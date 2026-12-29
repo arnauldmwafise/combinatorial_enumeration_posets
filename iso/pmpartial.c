@@ -227,7 +227,7 @@ static int hhas(const hset *h, u128 k) {
 /* ---- partial versions: core disconnected, self-duality not required ---- */
 static int is_pSL(const mat *m, int n) { int d = dL(m, n); if (d == 0 || d == n) return 0; mat s; sub(m, 0, n - d, &s); return !connected(&s, n - d); }
 static int is_pSR(const mat *m, int n) { int d = dR(m, n); if (d == 0 || d == n) return 0; mat s; sub(m, d, n, &s); return !connected(&s, n - d); }
-static int is_pDD(const mat *m, int n) {      /* Definition 3.15 with SL/SR replaced by pSL/pSR, all of (i)-(iii) tested */
+static int is_pDD(const mat *m, int n) {      /* Definition 4.14 (Definition 3.14 with SL/SR replaced by pSL/pSR), all of (i)-(iii) tested */
     if (n < 3) return 0;
     for (int j = 0; j < n; j++) if ((((m->r[n - 1] >> j) & 1)) != ((m->r[n - 1 - j]) & 1)) return 0;
     if (nmin_el(m, n) != nmax_el(m, n)) return 0;

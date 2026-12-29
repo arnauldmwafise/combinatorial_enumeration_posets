@@ -4,7 +4,7 @@ CFLAGS  ?= -O3 -Wall -Wextra
 PYTHON  ?= python3
 BUILD   := build
 
-.PHONY: all check test quick reproduce classification formulas paper clean
+.PHONY: all check test quick reproduce classification formulas clean
 
 all: $(BUILD)/pmgen $(BUILD)/pmrs
 
@@ -37,9 +37,6 @@ formulas:
 
 classification:
 	PYTHONPATH=src $(PYTHON) scripts/reproduce_classification.py 10 data/classification.json
-
-paper:
-	cd paper && for i in 1 2 3; do pdflatex -interaction=nonstopmode mwafise_poset_matrices_revised.tex; done
 
 clean:
 	rm -rf $(BUILD) .pytest_cache src/posetmatrices/__pycache__ tests/__pycache__

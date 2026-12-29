@@ -61,7 +61,7 @@ def from_string(s: str) -> Matrix:
 
 
 def is_poset_matrix(M: Matrix) -> bool:
-    """Lower unitriangular and transitive (Lemma 4.1(i))."""
+    """Lower unitriangular and transitive."""
     for j, r in enumerate(M):
         if not (r >> j) & 1 or r >> (j + 1):
             return False

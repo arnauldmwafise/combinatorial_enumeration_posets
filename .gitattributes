@@ -1,3 +1,4 @@
 # Language statistics on GitHub: count only the current code
 legacy/** linguist-vendored
 third_party/** linguist-vendored
+notebooks/** linguist-vendored

@@ -3,10 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
-paper/*.aux
-paper/*.log
-paper/*.out
-paper/*.toc
-# manuscript sources are kept private until publication
+# manuscript sources are not part of this repository; the paper is at https://doi.org/10.31219/osf.io/vg7pr_v2
 paper/
 .vscode/

@@ -1,5 +1,7 @@
 # How each number was computed
 
+Theorem, table and section numbers refer to the paper, [doi:10.31219/osf.io/vg7pr_v2](https://doi.org/10.31219/osf.io/vg7pr_v2).
+
 All logs are in `data/counts/`. File names: `A_<rule>.txt` (Method A, `pmgen`, initial set
 `{I₂, C₂}`), `A_boundary_conn.txt` (initial set `{C₂}`), `B_<rule>15.txt` (Method B, `pmrs`).
 Each line reads `n=.. total=.. connected=.. selfdual=.. selfdual_conn=..` (and the time per level

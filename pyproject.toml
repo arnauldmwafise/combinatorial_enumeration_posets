@@ -25,7 +25,7 @@ iso = ["pynauty>=2.8"]
 
 [project.urls]
 Homepage = "https://github.com/arnauldmwafise/combinatorial_enumeration_posets"
-Paper = "https://osf.io/preprints/osf/vg7pr_v1"
+Paper = "https://doi.org/10.31219/osf.io/vg7pr_v2"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -2,10 +2,11 @@
 
 Reference implementation accompanying
 
-    A. M. Mwafise, *Computational and combinatorial enumeration of poset matrices*.
+    A. M. Mwafise, *Computational and combinatorial enumeration of poset matrices*,
+    OSF Preprints, 2026, https://doi.org/10.31219/osf.io/vg7pr_v2
 
-The package is pure Python (no dependencies).  The high-performance generators of
-the paper (Algorithms 4.2 and 4.5) are the C programs in ``csrc/``; this package is
+The package is pure Python, except ``procedures.py``, which uses NumPy.  The high-performance generators of
+the paper (Procedure 1, and a supplementary reverse search) are the C programs in ``csrc/``; this package is
 an independent implementation used to cross-check them and to verify the structure
 theorems.
 """

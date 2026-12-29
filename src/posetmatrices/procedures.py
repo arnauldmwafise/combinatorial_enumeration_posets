@@ -1,4 +1,5 @@
-"""Procedures 1-23 of the paper "Computational and combinatorial enumeration of poset matrices".
+"""Procedures 1-22 of the paper "Computational and combinatorial enumeration of poset matrices",
+https://doi.org/10.31219/osf.io/vg7pr_v2 (Procedure 23, isomorphism classes, is in ``iso/``).
 
 NumPy implementation that follows the numbered procedures of the paper step by step. It is a
 cleaned-up form of the ``PosetOperad`` / ``PosetProcessor`` code of the first release
@@ -206,9 +207,9 @@ def enumerate_operadic_posets(initial: Sequence[Matrix], insertion: Sequence[Mat
     return (H, levels) if keep else H
 
 
-# --------------------------------------------------------------------------- Procedures 11-15
+# --------------------------------------------------------------------------- validation; Procedures 11-14
 def validate_poset_matrix(M) -> bool:
-    """Procedure 11 (with the explicit diagonal test of Step 3)."""
+    """Input validation (not a numbered procedure of the paper), with an explicit diagonal test."""
     M = np.asarray(M)
     if M.ndim != 2 or M.shape[0] != M.shape[1]:
         return False
@@ -222,15 +223,15 @@ def validate_poset_matrix(M) -> bool:
     return bool(np.array_equal(M == 0, P == 0))
 
 
-def compute_dual_poset_matrix(M: Matrix) -> Matrix:  # Procedure 12
+def compute_dual_poset_matrix(M: Matrix) -> Matrix:  # Procedure 11
     return M[::-1, ::-1].T.copy()
 
 
-def is_not_self_dual(M: Matrix) -> bool:            # Procedure 13
+def is_not_self_dual(M: Matrix) -> bool:            # Procedure 12
     return not np.array_equal(compute_dual_poset_matrix(M), M)
 
 
-def is_trivial_poset(M: Matrix) -> bool:            # Procedure 14
+def is_trivial_poset(M: Matrix) -> bool:            # Procedure 13
     return M.shape == (1, 1) and M[0, 0] == 1
 
 
@@ -256,7 +257,7 @@ def components(M: Matrix) -> List[List[int]]:
     return comps
 
 
-def is_connected_poset(M: Matrix) -> bool:          # Procedure 15
+def is_connected_poset(M: Matrix) -> bool:          # Procedure 14
     n = M.shape[0]
     if n == 0:
         return False
@@ -265,7 +266,7 @@ def is_connected_poset(M: Matrix) -> bool:          # Procedure 15
     return len(components(M)) == 1
 
 
-# --------------------------------------------------------------------------- Procedures 16-19
+# --------------------------------------------------------------------------- Procedures 15-18
 def terminal_chain_depth(M: Matrix) -> int:
     n, d = M.shape[0], 0
     while d < n and M[n - d - 1, : n - d].all():
@@ -284,17 +285,17 @@ def _core_ok(S: Matrix) -> bool:
     return (not is_connected_poset(S)) and is_not_self_dual(S)
 
 
-def is_semi_left_dualizable(M: Matrix) -> bool:     # Procedure 16
+def is_semi_left_dualizable(M: Matrix) -> bool:     # Procedure 15
     n, d = M.shape[0], terminal_chain_depth(M)
     return 0 < d < n and _core_ok(M[: n - d, : n - d])
 
 
-def is_semi_right_dualizable(M: Matrix) -> bool:    # Procedure 17
+def is_semi_right_dualizable(M: Matrix) -> bool:    # Procedure 16
     n, d = M.shape[0], initial_chain_depth(M)
     return 0 < d < n and _core_ok(M[d:, d:])
 
 
-def is_double_dualizable_poset(M: Matrix) -> bool:  # Procedure 18
+def is_double_dualizable_poset(M: Matrix) -> bool:  # Procedure 17
     n = M.shape[0]
     if n <= 2:
         return False
@@ -308,11 +309,11 @@ def is_double_dualizable_poset(M: Matrix) -> bool:  # Procedure 18
     return False
 
 
-def is_semi_equidualizable(M: Matrix) -> bool:      # Procedure 19
+def is_semi_equidualizable(M: Matrix) -> bool:      # Procedure 18
     return is_semi_left_dualizable(M) or is_semi_right_dualizable(M) or is_double_dualizable_poset(M)
 
 
-# --------------------------------------------------------------------------- Procedures 20-21
+# --------------------------------------------------------------------------- Procedures 19-20
 def ordinal_sum(A: Matrix, B: Matrix) -> Matrix:
     p, q = A.shape[0], B.shape[0]
     R = np.zeros((p + q, p + q), dtype=np.int64)
@@ -327,30 +328,30 @@ def direct_sum(A: Matrix, B: Matrix) -> Matrix:
     return R
 
 
-def transform_double_to_semi_left(M: Matrix, d1: int, d2: int) -> Matrix:   # Procedure 20
+def transform_double_to_semi_left(M: Matrix, d1: int, d2: int) -> Matrix:   # Procedure 19
     n = M.shape[0]
     return ordinal_sum(M[d1: n - d2, d1: n - d2], chain(d1 + d2))
 
 
-def transform_double_to_semi_right(M: Matrix, d1: int, d2: int) -> Matrix:  # Procedure 20
+def transform_double_to_semi_right(M: Matrix, d1: int, d2: int) -> Matrix:  # Procedure 19
     n = M.shape[0]
     return ordinal_sum(chain(d1 + d2), M[d1: n - d2, d1: n - d2])
 
 
-def transform_semi_left_to_double(M: Matrix, d: int) -> Matrix:             # Procedure 21
+def transform_semi_left_to_double(M: Matrix, d: int) -> Matrix:             # Procedure 20
     if d % 2:
-        raise ValueError("Procedure 21 requires an even depth d = 2c")
+        raise ValueError("Procedure 20 requires an even depth d = 2c")
     c, n = d // 2, M.shape[0]
     return ordinal_sum(ordinal_sum(chain(c), M[: n - d, : n - d]), chain(c))
 
 
-def transform_semi_right_to_double(M: Matrix, d: int) -> Matrix:            # Procedure 21
+def transform_semi_right_to_double(M: Matrix, d: int) -> Matrix:            # Procedure 20
     return compute_dual_poset_matrix(transform_semi_left_to_double(compute_dual_poset_matrix(M), d))
 
 
-# --------------------------------------------------------------------------- Procedures 22-23
+# --------------------------------------------------------------------------- Procedures 21-22
 def is_ordinal_sum_decomposable(M: Matrix) -> bool:
-    """Procedure 22 (sound, not complete: see Lemma 3.28 of the paper)."""
+    """Procedure 21 (sound, not complete: see Lemma 3.27 of the paper)."""
     n = M.shape[0]
     if n == 1 and M[0, 0] == 1:
         return True
@@ -382,7 +383,7 @@ def get_principal_submatrix(M: Matrix, W: Iterable[int]) -> Matrix:
     return M[np.ix_(idx, idx)]
 
 
-def is_direct_sum_decomposable(M: Matrix) -> bool:  # Procedure 23
+def is_direct_sum_decomposable(M: Matrix) -> bool:  # Procedure 22
     if is_connected_poset(M):
         return False
     return all(is_ordinal_sum_decomposable(get_principal_submatrix(M, W)) for W in components(M))

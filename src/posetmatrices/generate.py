@@ -66,7 +66,7 @@ def closure(rule: str, nmax: int) -> Family:
 
 # ---------------------------------------------------------------- reverse search
 def contraction(M: Matrix, j: int, rule: str) -> Matrix:
-    """kappa_j(M) of Lemma 4.4 (1-based j): delete element j+1 (general, min) or j (max)."""
+    """kappa_j(M) (1-based j): delete element j+1 (general, min) or j (max)."""
     n = len(M)
     drop = j if rule in ("general", "min") else j - 1      # 0-based index removed
     keep = [v for v in range(n) if v != drop]

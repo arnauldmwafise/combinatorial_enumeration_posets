@@ -12,13 +12,17 @@ authors:
     affiliation: "South East Technological University, Waterford, Ireland"
 keywords: [poset matrices, operads, Schroeder numbers, exhaustive enumeration, reverse search]
 preferred-citation:
-  type: article
+  type: generic
   title: "Computational and combinatorial enumeration of poset matrices"
   authors:
     - family-names: Mwafise
       given-names: Arnauld Mesinga
   year: 2026
-  notes: "Preprint https://osf.io/preprints/osf/vg7pr_v1"
+  publisher:
+    name: "OSF Preprints"
+  doi: 10.31219/osf.io/vg7pr_v2
+  url: "https://doi.org/10.31219/osf.io/vg7pr_v2"
+  notes: "Preprint, version 2"
 references:
   - type: article
     title: "Operads of poset matrices"

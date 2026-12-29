@@ -1,5 +1,5 @@
 """Recompute the classification statistics of Section 3 (and the family sizes of Section 2) with
-Procedures 1-23 (src/posetmatrices/procedures.py), for all eleven compositions and both
+Procedures 1-22 (src/posetmatrices/procedures.py), for all eleven compositions and both
 initialisations (2.8) and (2.12).
 
 usage: PYTHONPATH=src python3 scripts/reproduce_classification.py [NMAX=10] [out=data/classification.json]

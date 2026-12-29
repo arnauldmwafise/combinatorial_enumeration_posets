@@ -1,4 +1,4 @@
-"""Independent check of the unlabelled semi-equidualizable counts: repository Procedures 16-18 (NumPy) for the
+"""Independent check of the unlabelled semi-equidualizable counts: repository Procedures 15-17 (NumPy) for the
 labelled tests, pynauty certificates for the classes, brute-force canonical form for n <= 7."""
 import sys, json
 import os as _os; sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'src'))

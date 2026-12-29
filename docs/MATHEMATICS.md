@@ -1,12 +1,12 @@
 # Mathematical documentation
 
-Map from the results of the paper to the code.
+Map from the results of the paper ([doi:10.31219/osf.io/vg7pr_v2](https://doi.org/10.31219/osf.io/vg7pr_v2)) to the code.
 Labels are 1-based in the paper and 0-based in the code. Convention: `M[i][j] = 1` iff `j ⪯ i`
 (row `i` = elements below `i`, column `j` = elements above `j`).
 
 | paper | content | code |
 |---|---|---|
-| Def. 1.1–1.4 | poset matrix, Max/Min (column/row sums equal to 1), dual `M^op`, `+`, `⊕` | `procedures.py`: Procedures 3, 12; `matrices.py` |
+| Def. 1.1–1.4 | poset matrix, Max/Min (column/row sums equal to 1), dual `M^op`, `+`, `⊕` | `procedures.py`: Procedures 3, 11; `matrices.py` |
 | §1.2, Def. 1.5 | large Schröder `S_n`, super-Catalan `s_n`, Fibonacci `F_n` (recurrence, gf, Binet, palindromic compositions (1.6)), (alternating) Schröder trees | `formulas.py`, `structure.py`, `tests/test_derived_sequences.py` |
 | §1.3, Def. 1.6, Lemma 1.7, Table 1 | derived profiles: interleaving, duplication, lacunary form, complementary difference, partial sums; Fibonacci profiles (2.43) of models (b), (f), (g) | `tests/test_derived_sequences.py` |
 | Def. 2.1, Procedure 1, Prop. 2.2 | generated families `G_n`, `Gᶜ_n`; EnumerateOperadicPosets | `procedures.enumerate_operadic_posets`, `generate.left_growth`, `csrc/pmgen.c` |

@@ -1,13 +1,13 @@
-/* pmrs.c -- reverse-search variant of Procedure 1 (paper, Section 4.2; row n = 14 of Table 5): reverse-search ("canonical parent")
+/* pmrs.c -- reverse-search variant of Procedure 1 (supplementary, not in the paper): reverse-search ("canonical parent")
  * enumeration of G(general), G(min), G(max) without any deduplication ("Method B").
  *
  * Part of combinatorial_enumeration_posets (MIT licence).
  *
  * Canonical parent of M in G_n (n>=3): let (j*,B*) be the lexicographically largest
  * pair (position j in 0..n-2, B in {I2,C2}) such that the contraction A of M at
- * (j,j+1) is a poset matrix and A o_j B = M.  Property (H) of the paper guarantees
+ * (j,j+1) is a poset matrix and A o_j B = M.  Property (H) (docs/COMPUTATIONS.md) guarantees
  * A in G_{n-1}; independently, whenever the number of visited matrices of order n equals
- * |G_n| = S_{n-1} (Theorems 2.7, 2.13), every member has been visited exactly once.  A child M = A o_i B of A is accepted iff (i,B) = (j*,B*) and the
+ * |G_n| = S_{n-1} (Theorems 2.8, 2.14), every member has been visited exactly once.  A child M = A o_i B of A is accepted iff (i,B) = (j*,B*) and the
  * contraction at (j*,B*) equals A (automatic), so every element is visited exactly
  * once.  Memory: O(n^2) words; no hash table.
  *

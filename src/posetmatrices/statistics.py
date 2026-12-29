@@ -60,7 +60,7 @@ def is_double_dualizable(M: Matrix) -> bool:
 
 
 def is_ordinal_sum(M: Matrix) -> bool:
-    """M = A (+) B with A, B nonempty (exact test; Procedure 22 of the paper is procedures.is_ordinal_sum_decomposable)."""
+    """M = A (+) B with A, B nonempty (exact test; Procedure 21 of the paper is procedures.is_ordinal_sum_decomposable)."""
     n = len(M)
     for k in range(1, n):
         mask = (1 << k) - 1

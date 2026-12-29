@@ -1,4 +1,4 @@
-"""Procedures 1-23 reproduce the sequences of the paper (n <= 8 for speed)."""
+"""Procedures 1-22 reproduce the sequences of the paper (n <= 8 for speed)."""
 import numpy as np
 import pytest
 
