@@ -1,0 +1,28 @@
+# Started by hand (Actions > macOS > Run workflow): GitHub often has no free macOS machine and
+# then cancels the job, which would mark a correct commit as failed.
+name: macOS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip numpy pytest sympy
+      - name: Build C tools
+        run: make all
+      - name: Unit tests (structure theorems, Python vs C, formulas)
+        run: PYTHONPATH=src python -m pytest -q
+      - name: Formula verification against logged enumerations
+        run: python scripts/check_formulas.py data/counts

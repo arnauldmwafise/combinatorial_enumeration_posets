@@ -5,6 +5,13 @@ version: 2.0.0
 date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/arnauldmwafise/combinatorial_enumeration_posets"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25761746
+    description: "All versions (always leads to the latest one)"
+  - type: doi
+    value: 10.5281/zenodo.25761747
+    description: "Version 2.0.0"
 authors:
   - family-names: Mwafise
     given-names: Arnauld Mesinga
